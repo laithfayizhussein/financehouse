@@ -1,0 +1,84 @@
+name: financehouse
+description: "UAE mobile top-up — Finance House Flutter assessment."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+  bloc_concurrency: ^0.3.0
+  equatable: ^3.0.0
+
+  # Networking (+ mock interceptor)
+  dio: ^5.9.0
+  retrofit: ^4.9.2
+  json_annotation: ^4.12.0
+
+  # Dependency injection
+  get_it: ^9.2.0
+  injectable: ^3.0.0
+
+  # Offline / cache
+  connectivity_plus: ^7.0.0
+  hive_ce: ^2.11.0
+  hive_ce_flutter: ^2.3.0
+  shared_preferences: ^2.5.4
+
+  # UI / i18n
+  easy_localization: ^3.0.8
+  intl: ^0.20.2
+  characters: ^1.4.0
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.2.3
+  shimmer: ^4.0.0
+  lottie: ^3.3.2
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.10.5
+  injectable_generator: ^3.1.3
+  retrofit_generator: ^10.2.1
+  json_serializable: ^6.11.4
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/language/
+    - assets/svg/
+    - assets/lottie/
+  fonts:
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts/Raleway-400.ttf
+          weight: 400
+        - asset: assets/fonts/Raleway-500.ttf
+          weight: 500
+        - asset: assets/fonts/Raleway-600.ttf
+          weight: 600
+        - asset: assets/fonts/Raleway-700.ttf
+          weight: 700
+        - asset: assets/fonts/Raleway-800.ttf
+          weight: 800
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-400.ttf
+          weight: 400
+        - asset: assets/fonts/NotoNaskhArabic-600.ttf
+          weight: 600
+        - asset: assets/fonts/NotoNaskhArabic-700.ttf
+          weight: 700
