@@ -1,4 +1,4 @@
-# UAE Mobile Top-up — Finance House assessment
+# UAE Mobile Top-up — assessment
 
 A Flutter app for topping up UAE mobile numbers. You can:
 
